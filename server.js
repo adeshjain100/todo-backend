@@ -4,7 +4,7 @@ const mysql = require("mysql2/promise");
 
 // ====== CONFIG: fill these in ======
 const DB_CONFIG = {
-  host: "process.env.DB_HOST ", // MySQL VM IP
+  host: process.env.DB_HOST ,// MySQL VM IP
   port: 3306,
   user: "adesh",
   password: "nx2Tech123!",        // <-- enter your MySQL password here
